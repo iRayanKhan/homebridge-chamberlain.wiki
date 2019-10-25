@@ -34,4 +34,8 @@ Make sure to change the port, Mac address, and name.
 
 Enter in the new deviceID's in your ```config.json``` in your main HomeBridge bridge. You can now delete the test bridge using ```sudo rm -r GarageBridge/```.
 
+# 6) Multiple Device ID's per device.
+
+This issue is caused by the Api giving you the opener device ID, and the ethernet gateway device ID. To fix this just enter the one that starts with CG, if it's different try out all the device ID's it spits out and it will start working.
+
 If this doesn't work, please make a new issue.
