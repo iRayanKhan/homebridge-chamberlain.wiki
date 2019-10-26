@@ -1,9 +1,8 @@
 # Change Log:
 
 # V1.0.7:
-(In Progress, _MAY NOT_ have these changes in the final version)
-``` October 26th 2019```
-- Revert to V4 Api with UserAgent Patch for those who can't use the V5 Api. 
+``` In Progress```
+- Filter out ethernet gateways.
 
 # V1.0.6:
 ``` October 25th 2019```
