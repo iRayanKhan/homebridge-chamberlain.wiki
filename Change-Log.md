@@ -6,11 +6,10 @@
 - Revert to V4 Api with UserAgent Patch for those who can't use the V5 Api. 
 
 # V1.0.6:
-``` October 25th 2019``` (Beta - will be pushed around 8PM PDT.)
+``` October 25th 2019```
 - Add Homebridge-config-ui-x support with a schema.
 - Cleaned up ReadME
 - Cleaned up config setup
-- Testing this as a push to see if the V5 Api will roll to users who have the updates package, but nothing changed.
 
 # V1.0.5: 
 ```October 21st 2019```
