@@ -1,8 +1,9 @@
 # Change Log:
 
 # V1.0.7:
-``` In Progress```
-- Filter out ethernet gateways.
+``` In Progress - Awaiting Review```
+( Test with pull #67)
+- Fix for User Agent API change in the V5 API. 
 
 # V1.0.6:
 ``` October 25th 2019```
