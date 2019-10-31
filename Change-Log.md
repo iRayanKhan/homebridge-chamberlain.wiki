@@ -1,8 +1,7 @@
 # Change Log:
 
 # V1.0.7:
-```October 30th 2019```
-( Test with pull #67) - Not Pushed to NPM (Yet)
+```October 31st 2019```
 - Fix for User Agent API change in the V5 API. 
 
 # V1.0.6:
