@@ -1,5 +1,11 @@
 # Change Log:
 
+# V1.0.8: [BETA]
+```November 8th 2019```
+
+Install using #72
+- Fix for security token expiring
+
 # V1.0.7:
 ```October 31st 2019```
 - Fix for User Agent API change in the V5 API. 
