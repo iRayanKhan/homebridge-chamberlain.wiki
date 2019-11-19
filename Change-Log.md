@@ -1,9 +1,8 @@
 # Change Log:
 
-# V1.0.8: [BETA]
-```November 8th 2019```
+# V1.0.8:
+```November 10th 2019```
 
-Install using #72
 - Fix for security token expiring
 
 # V1.0.7:
