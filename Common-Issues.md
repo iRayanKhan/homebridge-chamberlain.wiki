@@ -39,3 +39,8 @@ Enter in the new deviceID's in your ```config.json``` in your main HomeBridge br
 This issue is caused by the Api giving you the opener device ID, and the ethernet gateway device ID. To fix this just enter the one that starts with CG, if it's different try out all the device ID's it spits out and it will start working.
 
 If this doesn't work, please make a new issue.
+
+
+# 7)  Error: invalid response, got HTTP 401: {"code":"401.207","message":"Unauthorized","description":"The user is locked out."}
+
+To fix this issue, please disable Touch/FaceID authentication in the MyQ app. 
